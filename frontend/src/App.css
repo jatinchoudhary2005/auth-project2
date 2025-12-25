@@ -1,0 +1,78 @@
+/* Page base setup */
+body {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(120deg, #6a11cb, #2575fc);
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Wrapper for login & signup cards */
+.container {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Common card design */
+.card {
+  background: #ffffff;
+  width: 340px;
+  padding: 36px 32px;
+  border-radius: 18px;
+  text-align: center;
+
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* Card heading */
+.card h2 {
+  margin-bottom: 24px;
+  font-size: 22px;
+  color: #2c2c2c;
+}
+
+/* Input fields */
+.card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.card input:focus {
+  outline: none;
+  border-color: #6a11cb;
+  box-shadow: 0 0 6px rgba(106, 17, 203, 0.4);
+}
+
+/* Buttons */
+.card button {
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  border-radius: 8px;
+  background-color: #6a11cb;
+  color: #fff;
+
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: background-color 0.3s ease;
+}
+
+.card button:hover {
+  background-color: #2575fc;
+}
